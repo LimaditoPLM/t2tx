@@ -1,6 +1,6 @@
-# Complete User Manual — `t2tx` (txt2tags eXtended)
+# Complete User Manual — t2tx (txt2tags eXtended)
 
-**Version:** 3.9-t2tx (Based on `txt2tags` 3.9)  
+**Version:** 1.0 (Based on `txt2tags` 3.9)  
 **License:** GNU General Public License v2 or later (GPLv2+)  
 **Language:** Python 3 (zero mandatory third-party dependencies)
 
